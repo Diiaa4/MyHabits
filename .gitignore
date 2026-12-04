@@ -2,12 +2,18 @@
 
 # dependencies
 node_modules/
+.agents/
+.claude/
 
 # Expo
 .expo/
 dist/
 web-build/
 expo-env.d.ts
+.gitignore
+.github/
+.vscode/
+AGENTS.md
 
 # Native
 .kotlin/
